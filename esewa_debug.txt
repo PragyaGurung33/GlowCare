@@ -1,0 +1,38 @@
+2026-07-20 13:38:23
+GET: Array
+(
+    [data] => eyJ0cmFuc2FjdGlvbl9jb2RlIjoiMDAwRzhUMCIsInN0YXR1cyI6IkNPTVBMRVRFIiwidG90YWxfYW1vdW50IjoiMzYwMC4wIiwidHJhbnNhY3Rpb25fdXVpZCI6Ik9SREVSLTQ2LTE3ODQ1NDc0MDgiLCJwcm9kdWN0X2NvZGUiOiJFUEFZVEVTVCIsInNpZ25lZF9maWVsZF9uYW1lcyI6InRyYW5zYWN0aW9uX2NvZGUsc3RhdHVzLHRvdGFsX2Ftb3VudCx0cmFuc2FjdGlvbl91dWlkLHByb2R1Y3RfY29kZSxzaWduZWRfZmllbGRfbmFtZXMiLCJzaWduYXR1cmUiOiJxb21WKzN0MkxnY2U3YXBpZThoTFVjVUtpMVh2SFpuRDV4L0NseTM5RTN3PSJ9
+)
+SESSION: Array
+(
+    [user_id] => 22
+    [user_name] => Sapana Karki
+    [user_type] => user
+    [user_email] => karkisapana1@gmail.com
+    [esewa_order_id] => 46
+    [esewa_amount_npr] => 3600
+    [esewa_uid] => 22
+    [esewa_transaction_uuid] => ORDER-46-1784547408
+)
+DECODED: {"transaction_code":"000G8T0","status":"COMPLETE","total_amount":"3600.0","transaction_uuid":"ORDER-46-1784547408","product_code":"EPAYTEST","signed_field_names":"transaction_code,status,total_amount,transaction_uuid,product_code,signed_field_names","signature":"qomV+3t2Lgce7apie8hLUcUKi1XvHZnD5x/Cly39E3w="}
+VERIFY URL: https://rc-epay.esewa.com.np/api/epay/transaction/status/?product_code=EPAYTEST&transaction_uuid=ORDER-46-1784547408&total_amount=3600.0
+HTTP: 200
+RESPONSE: {"product_code":"EPAYTEST","transaction_uuid":"ORDER-46-1784547408","total_amount":3600.0,"status":"COMPLETE","ref_id":"000G8T0"}
+2026-08-22 17:40:26 GET: Array
+(
+    [data] => eyJ0cmFuc2FjdGlvbl9jb2RlIjoiMDAwR1JHUSIsInN0YXR1cyI6IkNPTVBMRVRFIiwidG90YWxfYW1vdW50IjoiMTQ0MDAuMCIsInRyYW5zYWN0aW9uX3V1aWQiOiJPUkRFUi00OS0xNzg3NDEyODYyIiwicHJvZHVjdF9jb2RlIjoiRVBBWVRFU1QiLCJzaWduZWRfZmllbGRfbmFtZXMiOiJ0cmFuc2FjdGlvbl9jb2RlLHN0YXR1cyx0b3RhbF9hbW91bnQsdHJhbnNhY3Rpb25fdXVpZCxwcm9kdWN0X2NvZGUsc2lnbmVkX2ZpZWxkX25hbWVzIiwic2lnbmF0dXJlIjoiV2h3NHNhR293dWpRQ3c0ZnhkeFZ5RzlmMGdZbzR1dnFVT3VkSzNEYk1UUT0ifQ==
+)
+ SESSION: Array
+(
+    [user_id] => 5
+    [role] => user
+    [checkout_receiver_name] => pratima
+    [checkout_delivery_address] => swoyambhu
+    [esewa_order_id] => 49
+    [esewa_amount_npr] => 14400
+    [esewa_uid] => 5
+    [esewa_transaction_uuid] => ORDER-49-1787412862
+)
+
+2026-08-22 17:40:26 DECODED: {"transaction_code":"000GRGQ","status":"COMPLETE","total_amount":"14400.0","transaction_uuid":"ORDER-49-1787412862","product_code":"EPAYTEST","signed_field_names":"transaction_code,status,total_amount,transaction_uuid,product_code,signed_field_names","signature":"Whw4saGowujQCw4fxdxVyG9f0gYo4uvqUOudK3DbMTQ="}
+2026-08-22 17:40:28 VERIFY URL: https://rc-epay.esewa.com.np/api/epay/transaction/status/?product_code=EPAYTEST&transaction_uuid=ORDER-49-1787412862&total_amount=14400.0 HTTP: 200 RESPONSE: {"product_code":"EPAYTEST","transaction_uuid":"ORDER-49-1787412862","total_amount":14400.0,"status":"COMPLETE","ref_id":"000GRGQ"}
